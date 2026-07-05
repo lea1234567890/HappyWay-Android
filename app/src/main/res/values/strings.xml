@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">HAPPY_WAY</string>
+    <string name="mapbox_access_token">pk.replace_me</string>
+    <string name="scolaire">Scolaire</string>
+    <string name="groupe">Groupe</string>
+    <string name="particulier">Particulier</string>
+    <string name="selectGroupe">Sélection de groupe</string>
+    <string name="groupeName">Nom du groupe</string>
+    <string name="profName">Nom du professeur</string>
+    <string name="valider">Valider</string>
+    <string name="annuler">Annuler</string>
+    <string name="nom">Nom</string>
+
+    <string-array name="locations">
+        <item>Location1,43°19\'50.2"N,0°42'18.4"W,Label1,Description for Location1</item>
+        <item>Location2,43°19\'49.4"N,0°42'12.1"W,Label2,Description for Location2</item>
+        <item>Location3,43°19\'47.2"N,0°42'22.0"W,Label3,Description for Location3</item>
+    </string-array>
+    <string-array name="label">
+        <item>Le Sentier Magique</item>
+        <item>La Source</item>
+        <item>Osmonde Royale</item>
+        <item>Le Gardien de la Forêt</item>
+        <item>La prairie Dormante</item>
+        <item>La dernière étape</item>
+        <item>L arbe à voeux</item>
+        <item>Plessis</item>
+        <item>L equilibre Magique</item>
+    </string-array>
+    <string-array name="description">
+        <item>Bienvenue sur notre domaine. Ecoutez
+
+notre histoire et plongez dans
+
+l’aventure !
+
+Au fil des sentiers, vous trouverez des
+QR codes à scanner pour pouvoir
+continuer et découvrir petit à petit les
+
+merveilles de ce domaine...
+
+Ouvrez donc bien tus vos sens, écoutez
+sans faire trop de bruit pour ne pas
+déranger nos petits habitants et bonne
+
+chance !</item>
+        <item>En arrivant, vous pourrez voir le sureau noir que les fées
+
+utilisent pour soigner la fièvre et le rhume.
+
+Frêne
+
+Tamier Noir Tamier Noir
+
+Osmonde Royale
+Osmonde Royale
+
+En descendant les marches, vous trouverez le frêne
+ensorcelé à partir duquel les sorcières fabriquent leurs
+
+balais magiques.
+
+N’ayez pas peur de traverser le pont qui vous mènera à la
+forêt de fougères. Vous devrez alors trouver la souche de
+bois marquée d’un rond qui vous indiquera, du bout de son
+doigt, la fameuse Osmonde royale, princesse de la forêt.
+Tout en avançant, regardez autour de vous, de nombreuses
+
+espèces vivent ensemble et vous montrent la voie.</item>
+        <item>Félicitations, vous êtes arrivés devant la princesse Osmonde.
+
+En temps normal, vous auriez dû vous prosterner, mais celle-
+ci est de bonne humeur aujourd’hui. En réalité, cette fougère
+
+est protégée en France parce qu’elle est en voie de
+
+disparition.
+
+Osmonde Royale Osmonde Royale Noisetier Grand Chêne Grand Chêne
+
+Sur le chemin pour le prochain indice, vous rencontrerez des
+
+noisetiers dont les fruits sont un symbole de sagesse.
+
+Il vous faudra trouver un moyen de descendre afin d’arriver
+en face du grand chêne, roi de la forêt. Une fois devant lui,
+cherchez bien autour des souches, peut-être qu’il y aura un
+
+indice pour la suite de l’aventure ...</item>
+        <item>Vous voici arrivés au grand chêne. Si vous êtes assez silencieux,
+vous entendrez les oiseaux qu’il protège. Certains, comme la
+chouette, chassent la nuit. D’autres, comme le chardonneret ou la
+sittelle, sont visibles le jour. Tous sont essentiels à la nature car ils
+
+contribuent à l’équilibre de la forêt.
+
+Leurs chants attirent les femelles et leurs couleurs leur permettent
+
+de se cacher.
+
+Ils vous observent du haut de leurs perchoirs sans que vous ne
+puissiez les voir. Donc restez attentifs à leurs chants ! Et vous
+
+serez peut-être assez chanceux pour les apercevoir.
+            Pour continuer ce périple, cherchez les empreintes qui, du bout des
+
+pattes, vous guideront vers votre prochaine destination.</item>
+        <item>Les empreintes vous ont menées à l’entrée de la prairie. Elle
+abrite de nombreux terriers qui servent de maison à certains
+animaux. Il leur faut être malin pour choisir le bon sol pour ne
+pas qu’il s’effondre sur leur tête ! C’est pour cela qu’il faut
+regarder où l’ der où l’on met les pieds et ne pas taper sur le sol. Ce
+
+serait leur tremblement de terre à eux.
+
+Terrier de Terrier de
+Blaireau
+
+Terrier de Terrier de
+Renards Renards
+
+Terrier de Terrier de
+Taupe
+
+Les blaireaux sont très utiles pour les sols. Leurs grands
+terriers permettent de faire circuler l’eau et l’air pour que les
+plantes poussent. En plus, s’ils déménagent, leurs terriers
+serviront de maison à d’autres animaux, comme par exemple le
+
+renard.
+
+Pour poursuivre l’aventure, suivez les odeurs. Vous atteindrez
+
+alors le prochain point.</item>
+        <item>Vous voici maintenant presque arrivés. Si vous levez la tête, vous
+verrez dans les arbres de gros tas de feuilles en boule. C’est du
+gui ! Il se nourrit de l’arbre sur lequel il pousse et boit un peu de
+son sang : c’est ce qu’on appelle un parasite. Celui-là est toxique,
+
+il ne faut surtout pas en manger.
+
+Si vous baissez la tête, vous verrez du myosotis. Ce sont ces
+petites fleurs violettes. Nos fées les utilisent pour soigner et pour
+montrer leur amour. Elles sont aussi une source de nourriture
+
+adorée de nos chères petites abeilles.
+Gardez en tête que la nature reste fragile et il faut y faire
+attention. Les arbres les plus gros peuvent tomber face au vent.
+
+Comme quoi, rien ne résiste à Mère Nature.
+
+Pour finir cette aventure, avancez jusqu’à l’arbre magique. Les
+fées et sorcières exhausseront vos vœux avec une potion dont
+
+elles ont le secret !</item>
+        <item>Félicitations ! Vous arrivez au terme de ce sentier. Alors, que
+pensez vous de cet arbre ? Arrivez vous à ressentir toute la magie
+qu’il a emmagasiné en lui durant toute sa vie? Si c’est le cas vous
+savez quoi faire. Placer la paume de vôtre main sur le tronc et
+
+faites un vœux.
+
+Pour que ce vœu se réalise, les fées vont concocter une potion à
+base de bourgeon de noisetier, de racine de géranium en rajoutant
+un pétale d’arum d’Italie et arroser l’arbre avec cette potion. Cela
+
+lui permettra de libérer sa magie. Évidemment, les vœux se
+réaliseront uniquement si vous avez respecté la forêt et ses
+
+habitants durant le voyage.
+
+Ne touchez surtout pas les Arums d’Italie, elles sont toxiques pour
+
+les humains.</item>
+        <item>Vous vous trouvez au dessus de l’eau. Écoutez la, elle s’est frayée
+un chemin dans la terre juste sous vos pieds et ne ressort que plus
+
+loin. Les sorcières et les fées l’ont marquée de leur art en
+
+construisant un ornement tressé.
+
+En effet, beaucoup d’arbres aux branches souples comme le
+noisetier ou le cornouiller, peuvent être utilisés pour former des
+ornements tressés. Deux techniques sont possibles, le plessis et le
+plessage. Le plessis fait passer des branches coupées, en les
+
+entrelaçant autour de piquets. Contrairement au plessage, dont les
+branches sont encore vivantes, créant des clôtures vivantes.
+
+Les arbres de ces clôtures poussent formant des feuilles ce qui
+créé des refuges pour des petits animaux. Ainsi, ils ne gênes pas
+
+les agriculteurs et ne détruisent pas les champs.</item>
+        <item>Vous voici maintenant entre 2 mondes. La mare aux sorcières, un
+peu plus haute, abrite une ambiance lugubre. Les pratiques des
+sorcières consistent à protéger leurs proches des énergies
+
+malveillantes.
+
+Vous vous dirigez à présent vers la maison de leurs cousines : la
+mare aux fées. Les fées sont, elles, plus cachées et plus discrètes.
+Les fées utilisent leur magie pour concocter plats et remèdes à
+base de plantes. Le houx est une plante que les 2 cousines
+
+utilisent, car il est à la fois toxique et médicinal.
+
+Écoutez votre 6ème sens : celui qui ressent la magie, le bonheur,
+
+tout autour de vous. Sans cela, la vie serait bien triste.
+
+La Mare aux La Mare aux
+Sorcières Sorcières
+
+La Mare aux La Mare aux
+
+Fées
+Il ne vous reste plus qu’à remonter. Profitez et ouvrez tous vos
+sens, vous verrez peut-être des choses aussi inattendues que
+
+magiques...</item>
+    </string-array>
+</resources>
